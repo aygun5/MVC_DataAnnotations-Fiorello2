@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|c:\\users\\user\\desktop\\mvc_dataannotations\\mvc fiorella all\\mvc fiorella all\\areas\\admin\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|solutionrelative:mvc fiorella all\\areas\\admin\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|c:\\users\\user\\desktop\\mvc_dataannotations\\mvc fiorella all\\mvc fiorella all\\areas\\admin\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|solutionrelative:mvc fiorella all\\areas\\admin\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|c:\\users\\user\\desktop\\mvc_dataannotations\\mvc fiorella all\\mvc fiorella all\\areas\\admin\\views\\student\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|solutionrelative:mvc fiorella all\\areas\\admin\\views\\student\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|c:\\users\\user\\desktop\\mvc_dataannotations\\mvc fiorella all\\mvc fiorella all\\services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|solutionrelative:mvc fiorella all\\services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|c:\\users\\user\\desktop\\mvc_dataannotations\\mvc fiorella all\\mvc fiorella all\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|solutionrelative:mvc fiorella all\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|c:\\users\\user\\desktop\\mvc_dataannotations\\mvc fiorella all\\mvc fiorella all\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E07A3EBA-372E-2633-B311-927D66EEC2BC}|MVC Fiorella All\\MVC Fiorella All.csproj|solutionrelative:mvc fiorella all\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "RelativeDocumentMoniker": "MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "RelativeToolTip": "MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Detail.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-23T09:56:19.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Areas\\Admin\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "MVC Fiorella All\\Areas\\Admin\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Areas\\Admin\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "MVC Fiorella All\\Areas\\Admin\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T17:05:13.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "MVC Fiorella All\\Areas\\Admin\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T16:13:23.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "MVC Fiorella All\\Services\\Interfaces\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "MVC Fiorella All\\Services\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:22:21.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "MVC Fiorella All\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Services\\StudentService.cs",
+              "RelativeToolTip": "MVC Fiorella All\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:28:58.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "MVC Fiorella All\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MVC_DataAnnotations\\MVC Fiorella All\\MVC Fiorella All\\Models\\Student.cs",
+              "RelativeToolTip": "MVC Fiorella All\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:42:23.801Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
